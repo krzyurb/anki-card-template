@@ -1,0 +1,81 @@
+:root {
+  --fg: #111;
+  --muted: #6b7280;
+  --accent: #e5e7eb;
+  --radius: 14px;
+  --maxw: 720px;
+  --base: 18px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #e5e7eb;
+    --bg: #0b0b0c;
+    --muted: #9ca3af;
+    --accent: #1f2937;
+  }
+}
+
+html,
+body {
+  color: var(--fg);
+  font: 500 var(--base)/1.45 system-ui, -apple-system, "Segoe UI",
+    Roboto, "Noto Sans", Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.panel {
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.main {
+  font-size: clamp(26px, 4.4vw, 42px);
+  line-height: 1.2;
+  text-align: center;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  letter-spacing: 0.2px;
+}
+
+.hint,
+.meta {
+  margin-top: 5px;
+  font-size: clamp(12px, 2.3vw, 16px);
+  color: var(--muted);
+  text-align: center;
+}
+
+.divider {
+  height: 1px;
+  margin: 22px 0;
+  background: var(--accent);
+  border: 0;
+}
+
+.example,
+.notes {
+  margin-top: 12px;
+  font-size: clamp(16px, 2.6vw, 18px);
+  text-align: left;
+}
+
+.cloze {
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent);
+  padding: 0 2px;
+  border-radius: 3px;
+}
